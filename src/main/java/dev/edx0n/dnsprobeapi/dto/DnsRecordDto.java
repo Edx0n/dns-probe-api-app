@@ -1,0 +1,1 @@
+package dev.edx0n.dnsprobeapi.dto; import jakarta.validation.constraints.NotBlank; public record DnsRecordDto(@NotBlank String domain, @NotBlank String type, @NotBlank String value, int ttl) {}

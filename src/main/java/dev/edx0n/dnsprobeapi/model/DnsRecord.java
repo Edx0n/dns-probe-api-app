@@ -1,0 +1,1 @@
+package dev.edx0n.dnsprobeapi.model; public record DnsRecord(String id, String domain, String type, String value, int ttl) {}
